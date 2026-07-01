@@ -1,0 +1,4 @@
+{"timestamp": "2026-06-30T10:00:00+00:00", "run_id": "run-brain-1", "event_type": "plan", "payload": {"step": "decompose"}}
+{"timestamp": "2026-06-30T10:05:00+00:00", "run_id": "run-brain-1", "event_type": "failure", "payload": {"message": "Missing verification checklist", "code": "VERIFY_GAP"}}
+{"timestamp": "2026-06-30T11:00:00+00:00", "run_id": "run-scout-1", "event_type": "verification_failed", "payload": {"message": "Missing verification checklist", "status": "failed"}}
+{"timestamp": "2026-06-30T12:00:00+00:00", "run_id": "run-engineer-1", "event_type": "gate_failed", "payload": {"reason": "tests did not pass", "status": "failed"}}
