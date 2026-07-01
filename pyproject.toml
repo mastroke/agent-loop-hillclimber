@@ -1,0 +1,8 @@
+[project]
+name = "agent-loop-hillclimber"
+version = "0.1.0"
+description = "Trace-driven harness hill-climber for agent stacks"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
